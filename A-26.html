@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A26 - Image Map</title>
+</head>
+<body>
+    <h2>Clickable Zones</h2>
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='120'><rect width='150' height='120' fill='%2338bdf8'/><rect x='150' width='150' height='120' fill='%23fbbf24'/><text x='45' y='65' font-family='sans-serif' font-size='16'>LEFT</text><text x='195' y='65' font-family='sans-serif' font-size='16'>RIGHT</text></svg>" alt="Map Demo" width="300" height="120" usemap="#zones">
+    <map name="zones">
+        <area shape="rect" coords="0,0,150,120" href="#left" alt="Left Zone">
+        <area shape="rect" coords="150,0,300,120" href="#right" alt="Right Zone">
+    </map>
+    <p id="left">Left zone clicked!</p>
+    <p id="right">Right zone clicked!</p>
+</body>
+</html>
