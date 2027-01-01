@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A25 - Canvas Drawing</title>
+</head>
+<body>
+    <h2>Canvas Box</h2>
+    <canvas id="c" width="220" height="100" style="border:1px solid #000;"></canvas>
+    <script>
+        const ctx = document.getElementById('c').getContext('2d');
+        ctx.fillStyle = '#0ea5e9';
+        ctx.fillRect(20, 20, 180, 60);
+    </script>
+</body>
+</html>
